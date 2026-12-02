@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T22:46:13.165Z",
+  "lastUpdated": "2026-12-02T21:41:30.546Z",
   "lastRunStatus": "ok",
   "homeDistanceAvailable": true,
   "sourceRunSummary": [
@@ -71,11 +71,11 @@
       "sourceId": "edjoin",
       "sourceName": "EDJOIN",
       "status": "ok",
-      "jobsFound": 13,
+      "jobsFound": 14,
       "filterBreakdown": {
-        "raw": 13,
+        "raw": 14,
         "droppedMissingFields": 0,
-        "droppedKeyword": 7,
+        "droppedKeyword": 8,
         "droppedCounty": 0,
         "droppedExpired": 0,
         "kept": 6,
@@ -91,8 +91,9 @@
           "RSP Teacher *High Demand Bonus $4000*(Specialist, Mod/Severe, TK-5th, Special Day Class Teacher) @ Gateway International School (GIS)",
           "Technology Specialist II",
           "Governance Technology Specialist (limited term), Policy and Governance Technology Services",
-          "Admissions & Family Services Technician at Early Childhood Education (PC #: 28165 / Job ID 9314)",
-          "Admissions & Family Services Technician at Marvin Marshall (PC #: 28167 / Job ID 9193)"
+          "Payroll Technician I (1.0 FTE) at Payroll (PC #: 37370 / Job ID# 9338)",
+          "LEAD TRANS OPER TECHNICIAN 8 Hours per day / 1.0 FTE at Transportation (PC #5415 / Job ID: #9289)",
+          "Admissions & Family Services Technician at Early Childhood Education (PC #: 28165 / Job ID 9314)"
         ]
       }
     }
@@ -116,14 +117,14 @@
       "sourceId": "losrios-schooljobs",
       "sourceName": "Los Rios Community College District",
       "sourceWebsite": "SchoolJobs.com",
-      "fetchedAt": "2026-12-01T22:46:13.165Z",
+      "fetchedAt": "2026-12-02T21:41:30.546Z",
       "id": "85849f6273acc328",
       "alsoListedOn": [],
       "cityLat": 38.5810606,
       "cityLon": -121.493895,
       "distanceMiles": 10.2,
       "firstSeen": "2026-12-01T22:46:13.165Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "title": "Computer Information Systems Adjunct Assistant Professor Pool",
@@ -143,14 +144,14 @@
       "sourceId": "losrios-schooljobs",
       "sourceName": "Los Rios Community College District",
       "sourceWebsite": "SchoolJobs.com",
-      "fetchedAt": "2026-12-01T22:46:13.165Z",
+      "fetchedAt": "2026-12-02T21:41:30.546Z",
       "id": "c660f8dfb2fc24e6",
       "alsoListedOn": [],
       "cityLat": 38.5810606,
       "cityLon": -121.493895,
       "distanceMiles": 10.2,
       "firstSeen": "2026-12-01T22:46:13.165Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "title": "Computer Science Adjunct Assistant Professor Pool",
@@ -170,14 +171,14 @@
       "sourceId": "losrios-schooljobs",
       "sourceName": "Los Rios Community College District",
       "sourceWebsite": "SchoolJobs.com",
-      "fetchedAt": "2026-12-01T22:46:13.165Z",
+      "fetchedAt": "2026-12-02T21:41:30.546Z",
       "id": "f4d67affab2628dc",
       "alsoListedOn": [],
       "cityLat": 38.5810606,
       "cityLon": -121.493895,
       "distanceMiles": 10.2,
       "firstSeen": "2026-12-01T22:46:13.165Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "title": "Information Technology Business/Technical Analyst I",
@@ -197,14 +198,14 @@
       "sourceId": "losrios-schooljobs",
       "sourceName": "Los Rios Community College District",
       "sourceWebsite": "SchoolJobs.com",
-      "fetchedAt": "2026-12-01T22:46:13.165Z",
+      "fetchedAt": "2026-12-02T21:41:30.546Z",
       "id": "553484790cee9059",
       "alsoListedOn": [],
       "cityLat": 38.5810606,
       "cityLon": -121.493895,
       "distanceMiles": 10.2,
       "firstSeen": "2026-12-01T22:46:13.165Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "title": "Information Technology Infrastructure Analyst Level I/II",
@@ -224,14 +225,14 @@
       "sourceId": "sacramento-governmentjobs",
       "sourceName": "Sacramento County",
       "sourceWebsite": "GovernmentJobs.com",
-      "fetchedAt": "2026-12-01T22:46:13.165Z",
+      "fetchedAt": "2026-12-02T21:41:30.546Z",
       "id": "8de569ca97d32829",
       "alsoListedOn": [],
       "cityLat": 38.5810606,
       "cityLon": -121.493895,
       "distanceMiles": 10.2,
       "firstSeen": "2026-12-01T22:46:13.165Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "title": "Technology Specialist II",
@@ -251,7 +252,7 @@
       "sourceId": "edjoin",
       "sourceName": "EDJOIN",
       "sourceWebsite": "EDJOIN.org",
-      "fetchedAt": "2026-12-01T22:46:13.165Z",
+      "fetchedAt": "2026-12-02T21:41:30.546Z",
       "id": "7fe5da5ffa4de425",
       "alsoListedOn": [],
       "cityLat": 38.7521235,
@@ -278,7 +279,7 @@
       "sourceId": "sacramento-governmentjobs",
       "sourceName": "Sacramento County",
       "sourceWebsite": "GovernmentJobs.com",
-      "fetchedAt": "2026-12-01T22:46:13.165Z",
+      "fetchedAt": "2026-12-02T21:41:30.546Z",
       "id": "775549e02e6a83ee",
       "alsoListedOn": [],
       "cityLat": 38.5810606,
@@ -305,7 +306,7 @@
       "sourceId": "sacramento-governmentjobs",
       "sourceName": "Sacramento County",
       "sourceWebsite": "GovernmentJobs.com",
-      "fetchedAt": "2026-12-01T22:46:13.165Z",
+      "fetchedAt": "2026-12-02T21:41:30.546Z",
       "id": "af32e999b4bc6d7b",
       "alsoListedOn": [],
       "cityLat": 38.5810606,
@@ -332,7 +333,7 @@
       "sourceId": "sacramento-governmentjobs",
       "sourceName": "Sacramento County",
       "sourceWebsite": "GovernmentJobs.com",
-      "fetchedAt": "2026-12-01T22:46:13.165Z",
+      "fetchedAt": "2026-12-02T21:41:30.546Z",
       "id": "740fecbc1e79c0f0",
       "alsoListedOn": [],
       "cityLat": 38.5810606,
@@ -359,7 +360,7 @@
       "sourceId": "sacramento-governmentjobs",
       "sourceName": "Sacramento County",
       "sourceWebsite": "GovernmentJobs.com",
-      "fetchedAt": "2026-12-01T22:46:13.165Z",
+      "fetchedAt": "2026-12-02T21:41:30.546Z",
       "id": "238e652e9a2d0c4d",
       "alsoListedOn": [],
       "cityLat": 38.5810606,
@@ -386,7 +387,7 @@
       "sourceId": "edjoin",
       "sourceName": "EDJOIN",
       "sourceWebsite": "EDJOIN.org",
-      "fetchedAt": "2026-12-01T22:46:13.165Z",
+      "fetchedAt": "2026-12-02T21:41:30.546Z",
       "id": "263749c8936a840d",
       "alsoListedOn": [],
       "cityLat": 38.2546373,
@@ -413,7 +414,7 @@
       "sourceId": "edjoin",
       "sourceName": "EDJOIN",
       "sourceWebsite": "EDJOIN.org",
-      "fetchedAt": "2026-12-01T22:46:13.165Z",
+      "fetchedAt": "2026-12-02T21:41:30.546Z",
       "id": "3d40c77c76d398b2",
       "alsoListedOn": [],
       "cityLat": 38.5435526,
@@ -440,7 +441,7 @@
       "sourceId": "edjoin",
       "sourceName": "EDJOIN",
       "sourceWebsite": "EDJOIN.org",
-      "fetchedAt": "2026-12-01T22:46:13.165Z",
+      "fetchedAt": "2026-12-02T21:41:30.546Z",
       "id": "1e31a3ab73d3b725",
       "alsoListedOn": [],
       "cityLat": 38.5810606,
@@ -467,7 +468,7 @@
       "sourceId": "edjoin",
       "sourceName": "EDJOIN",
       "sourceWebsite": "EDJOIN.org",
-      "fetchedAt": "2026-12-01T22:46:13.165Z",
+      "fetchedAt": "2026-12-02T21:41:30.546Z",
       "id": "36e1905cbb2ba829",
       "alsoListedOn": [],
       "cityLat": 38.5810606,
@@ -494,7 +495,7 @@
       "sourceId": "edjoin",
       "sourceName": "EDJOIN",
       "sourceWebsite": "EDJOIN.org",
-      "fetchedAt": "2026-12-01T22:46:13.165Z",
+      "fetchedAt": "2026-12-02T21:41:30.546Z",
       "id": "f02d8eec625974a7",
       "alsoListedOn": [],
       "cityLat": 38.5810606,
